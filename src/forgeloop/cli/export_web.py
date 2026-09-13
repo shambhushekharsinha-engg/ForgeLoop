@@ -182,7 +182,7 @@ def export_dashboard(registry=None, output_dir="public", plots_dir="docs/plots")
             <!-- Gallery -->
             <section id="gallery" class="mb-16">
                 <h2 class="text-3xl font-black mb-6 text-white uppercase tracking-widest flex items-center gap-3">
-                    <span class="text-cyan-500">📊</span> Local Trajectory Plots
+                    <span class="text-cyan-500">📊</span> Synthetic Telemetry Assets
                 </h2>
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
                     __PLOTS_GALLERY__
