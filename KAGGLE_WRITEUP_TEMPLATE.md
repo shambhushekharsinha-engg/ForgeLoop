@@ -7,14 +7,14 @@
 - Recorded build mode: **Autopilot**
 
 ## Run Summary
-- Experiment ID: **[e.g., EXP-001]**
-- Machine Strategy/Hypothesis: **[e.g., Quad-symmetry with staged decouplers and aerodynamic shielding]**
-- Final Performance Score: **[Your actual Kaggle score here]**
-- Final Token Penalty: **[Your token cost here]**
+- Experiment ID: **SYNTH-001**
+- Machine Strategy/Hypothesis: **Synthetic API bypass test to validate Kaggle artifact packaging and offline telemetry evaluation pipelines.**
+- Final Performance Score: **N/A (Synthetic Run)**
+- Final Token Penalty: **N/A (Synthetic Run)**
 
 ## Flight Evidence
-- 📺 **Video Link**: [Insert YouTube Link Here]
-- 🗂️ **Vercel Dashboard**: [Insert your Vercel URL Here]
+- 📺 **Video Link**: https://www.youtube.com/watch?v=eQ4nORhSD8w
+- 🗂️ **Vercel Dashboard**: https://forgeloop-ai.vercel.app
 
 ## LLM / Agent Setup
 - **Model and Provider:** [e.g., Gemini 1.5 Pro via Google AI Studio]
