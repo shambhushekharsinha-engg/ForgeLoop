@@ -166,15 +166,8 @@ def export_dashboard(registry=None, output_dir="public", plots_dir="docs/plots")
                     <h2 class="text-3xl font-black mb-6 text-white uppercase tracking-widest flex items-center gap-3">
                         <span class="text-purple-500">>></span> Flight Evidence
                     </h2>
-                    <div class="aspect-video bg-[#050505] rounded-xl border border-gray-800 flex flex-col items-center justify-center p-8 shadow-[0_0_30px_rgba(168,85,247,0.15)] relative overflow-hidden group">
-                        <!-- Video Placeholder UI -->
-                        <div class="absolute inset-0 bg-gradient-to-br from-purple-900/10 to-cyan-900/10"></div>
-                        <div class="text-cyan-500/50 mb-4 animate-pulse">
-                            <svg class="w-20 h-20" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1" d="M15 10l4.553-2.276A1 1 0 0121 8.618v6.764a1 1 0 01-1.447.894L15 14M5 18h8a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v8a2 2 0 002 2z"></path></svg>
-                        </div>
-                        <h3 class="text-xl text-white font-bold tracking-widest relative z-10">VIDEO EVIDENCE PENDING</h3>
-                        <p class="text-gray-500 mt-2 text-sm relative z-10">Record your final screen recording tomorrow and upload it to YouTube.</p>
-                        <p class="text-gray-600 mt-1 text-xs relative z-10">Edit export_web.py to replace this block with your YouTube iframe.</p>
+                    <div class="aspect-video bg-black rounded-xl border border-gray-800 flex items-center justify-center p-2 shadow-[0_0_30px_rgba(168,85,247,0.15)] relative z-10">
+                        <iframe width="100%" height="100%" src="https://www.youtube.com/embed/eQ4nORhSD8w?rel=0" title="ForgeLoop Synthetic Demonstration" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen class="rounded-lg"></iframe>
                     </div>
                 </section>
             </section>
