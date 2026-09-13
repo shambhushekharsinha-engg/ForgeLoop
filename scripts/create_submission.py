@@ -48,7 +48,8 @@ def main():
     success_text.append(f"{size_mb:.2f} MB\n", style="cyan")
     
     console.print(Panel(success_text, title="READY FOR KAGGLE", border_style="green", expand=False))
-    console.print("\n[bold yellow]Upload this zip file to Kaggle along with your YouTube link![/bold yellow]\n")
+    console.print("\n[bold yellow]Upload this zip file to Kaggle along with your YouTube link![/bold yellow]")
+    console.print("[bold cyan]Don't forget to copy and paste the KAGGLE_WRITEUP_TEMPLATE.md into the Kaggle description box![/bold cyan]\n")
 
 if __name__ == '__main__':
     main()
