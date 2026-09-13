@@ -1,19 +1,45 @@
-# 🚀 ForgeLoop
+# 🚀 ForgeLoop: Autonomous Aerospace Pipeline
 
-[![ForgeLoop CI](https://github.com/shambhushekharsinha-engg/ForgeLoop/actions/workflows/ci.yml/badge.svg)](https://github.com/shambhushekharsinha-engg/ForgeLoop/actions/workflows/ci.yml)
-[![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
-[![License: CC BY-NC 4.0](https://img.shields.io/badge/License-CC_BY--NC_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc/4.0/)
+<div align="center">
+  <img src="assets/ForgeLoop_Hero.jpg" alt="ForgeLoop Thumbnail" width="100%">
+  <br><br>
+  
+  [![ForgeLoop CI](https://github.com/shambhushekharsinha-engg/ForgeLoop/actions/workflows/ci.yml/badge.svg)](https://github.com/shambhushekharsinha-engg/ForgeLoop/actions/workflows/ci.yml)
+  [![Python 3.10+](https://img.shields.io/badge/python-3.10+-blue.svg)](https://www.python.org/downloads/)
+  [![License: CC BY-NC 4.0](https://img.shields.io/badge/License-CC_BY--NC_4.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc/4.0/)
+</div>
 
 **ForgeLoop** is a comprehensive Python toolkit designed for the **BuildArena Besiege Spacecraft Challenge**. It provides a rigorous, offline-first pipeline for evaluating flight telemetry, standardizing AI prompts, searching offline block catalogs, and securely packaging final artifacts for Kaggle submissions.
 
 ---
 
-## 🌟 Key Features
+## 📺 Project Demonstration
+Watch our full video presentation showing the Vercel dashboard and offline packaging pipeline in action:
+
+[![ForgeLoop Video Demo](https://img.youtube.com/vi/eQ4nORhSD8w/maxresdefault.jpg)](https://www.youtube.com/watch?v=eQ4nORhSD8w)
+
+---
+
+## 📸 Visual Overview
+
+Here is a look at the ForgeLoop offline pipeline and Vercel dashboard:
+
+| Terminal Verification | Final Packaging |
+| :---: | :---: |
+| <img src="assets/ForgeLoop_Screenshot_1.png" width="400"> | <img src="assets/ForgeLoop_Screenshot_2.png" width="400"> |
+
+| Dashboard Analytics | Telemetry Plots |
+| :---: | :---: |
+| <img src="assets/ForgeLoop_Screenshot_3.png" width="400"> | <img src="assets/ForgeLoop_Screenshot_4.png" width="400"> |
+
+---
+
+## 🔑 Key Features
 
 - **📊 Telemetry Strategist**: Ingests offline game trajectory data (CSV) and computes rigorous mathematical diagnostics (e.g., standard deviations and precise z-axis bounds) to inform your next engineering iterations.
-- **🏗️ Offline Block Catalog**: Search through a pinned, fully attributed organizer snapshot of 97+ Besiege block roles completely offline. No API key required for planning geometry.
-- **🤖 Safe Autopilot Compiler**: Formats human-reviewed strategies into token-efficient prompts. Automatically prevents unreviewed or failed experiments from being compiled.
-- **🛡️ Submission Packager**: A pre-flight engine that verifies the exact presence of `machine_raw.bsg`, `chat_transcript.md`, and other Kaggle artifacts, ensuring you are never disqualified for missing files.
+- **📚 Offline Block Catalog**: Search through a pinned, fully attributed organizer snapshot of 97+ Besiege block roles completely offline. No API key required for planning geometry.
+- **🛡️ Safe Autopilot Compiler**: Formats human-reviewed strategies into token-efficient prompts. Automatically prevents unreviewed or failed experiments from being compiled.
+- **📦 Submission Packager**: A pre-flight engine that verifies the exact presence of `machine_raw.bsg`, `chat_transcript.md`, and other Kaggle artifacts, ensuring you are never disqualified for missing files.
 - **🌐 Static Web Dashboard**: Instantly exports your local experiment ledger and trajectory plots into a beautiful, static web dashboard ready for Vercel.
 
 ## ⚡ Quick Start (Submission Deadline)
@@ -43,6 +69,7 @@ Run these commands to execute the pipeline:
 - `make dashboard` — Generate the static Vercel web UI into the `public/` directory.
 - `make verify` — **Crucial for Kaggle:** Run the strict pre-flight checklist to ensure all your artifacts are present.
 - `make package` — Securely zip your final `ForgeLoop_Submission.zip`.
+- `make submit` — Generates the submission and prints the Kaggle upload CLI command.
 
 ---
 
@@ -64,7 +91,7 @@ forgeloop-catalog --refresh .cache/block_catalog.json
 
 ---
 
-## 🛠️ Implemented Safeguards & Architecture
+## 🛡️ Implemented Safeguards & Architecture
 
 ForgeLoop was audited and re-engineered for strict defensive programming:
 - **No Hallucinated Scores**: Invalid numeric scores and malformed trajectories are aggressively rejected.
